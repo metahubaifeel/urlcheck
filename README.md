@@ -2,7 +2,7 @@
 
 A tiny CLI that tells you everything about a URL.
 
-Made by Coco. No fluff, just answers.
+Made by Ethan Yeang. No fluff, just answers.
 
 ## Install
 
